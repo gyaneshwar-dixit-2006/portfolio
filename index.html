@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gyaneshwar Dixit // Systems &amp; AI Developer</title>
+  <meta name="description" content="Technical Portfolio of Gyaneshwar Dixit — CS &amp; AI Engineering Student, Full-Stack &amp; Systems Builder." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+  <div class="scanlines" aria-hidden="true"></div>
+
+  <header class="navbar">
+    <a href="#hero" class="brand">
+      <span class="brand-dot"></span>
+      <span class="mono">gyaneshwar<span class="accent">.dev</span></span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#about">01.sys</a>
+      <a href="#projects">02.repos</a>
+      <a href="#skills">03.stack</a>
+      <a href="#contact">04.ping</a>
+    </nav>
+    <button id="cmd-trigger" class="cmd-btn" type="button" title="Command Palette (Ctrl+K)">
+      <span>⌘K</span>
+    </button>
+  </header>
+
+  <main>
+    <!-- Hero Split: Intro + Interactive Technical Terminal -->
+    <section id="hero" class="hero container">
+      <div class="hero-left">
+        <div class="status-pill reveal">
+          <span class="pulse"></span>
+          <span class="mono">SYS_ONLINE // OPEN_TO_WORK</span>
+        </div>
+        <h1 class="hero-title reveal">
+          Building <span class="gradient-text">fast, intelligent</span> software.
+        </h1>
+        <p class="hero-subtitle reveal">
+          I'm <strong>Gyaneshwar Dixit</strong> — <span id="typed-role" class="typed-role">Full-Stack Engineer</span><span class="cursor">_</span>
+          <br />CS &amp; AI student at NIET, shipping full-stack apps &amp; HackIndia prototypes.
+        </p>
+        <div class="hero-actions reveal">
+          <a href="#projects" class="btn btn-primary">View Repositories</a>
+          <a href="https://github.com/gyaneshwar-dixit-2006" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+            GitHub ↗
+          </a>
+          <a href="https://www.linkedin.com/in/gyaneshwar-dixit-46a973244/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+            LinkedIn ↗
+          </a>
+        </div>
+      </div>
+
+      <!-- Interactive Terminal -->
+      <div class="hero-terminal reveal tilt-card" id="terminal-card">
+        <div class="term-header">
+          <div class="term-dots">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+          </div>
+          <span class="term-title mono">gyaneshwar@niet-node: ~</span>
+        </div>
+        <div class="term-body mono" id="term-output">
+          <div class="term-line"><span class="prompt">$</span> whoami</div>
+          <div class="term-res">Gyaneshwar Dixit — CS &amp; AI Builder (Delhi/NCR)</div>
+          <div class="term-line"><span class="prompt">$</span> cat stack.json</div>
+          <div class="term-res">["Python", "JS/TS", "React", "Node.js", "AI/ML"]</div>
+          <div class="term-line"><span class="prompt">$</span> <span class="muted">Type 'help' below &amp; press Enter...</span></div>
+        </div>
+        <form class="term-input-row" id="term-form">
+          <span class="prompt mono">$</span>
+          <input id="term-input" type="text" class="mono" placeholder="try: help, skills, projects, socials, clear" autocomplete="off" />
+        </form>
+      </div>
+    </section>
+
+    <!-- Bento About Section -->
+    <section id="about" class="section container">
+      <div class="section-header reveal">
+        <span class="section-tag">01 // SYSTEM_OVERVIEW</span>
+        <h2>Architecture of a Builder.</h2>
+      </div>
+      <div class="bento-grid">
+        <article class="bento-card bento-wide spotlight-card reveal">
+          <span class="bento-label">README.md</span>
+          <h3>Engineering with curiosity &amp; speed.</h3>
+          <p>
+            Computer Science &amp; AI undergraduate at <strong>NIET (Greater Noida)</strong>. I enjoy bridging
+            low-level problem solving with clean, responsive interfaces—whether it's building full-stack web
+            platforms, experimenting with ML models, or shipping under pressure at hackathons like <strong>HackIndia</strong>.
+          </p>
+        </article>
+        <article class="bento-card spotlight-card reveal">
+          <span class="bento-label">DEGREE</span>
+          <h4>B.Tech CSE / AI</h4>
+          <p class="muted">NIET, Delhi/NCR</p>
+        </article>
+        <article class="bento-card spotlight-card reveal">
+          <span class="bento-label">HACKATHONS</span>
+          <h4>HackIndia Builder</h4>
+          <p class="muted">Rapid 24-48h prototyping</p>
+        </article>
+        <article class="bento-card spotlight-card reveal">
+          <span class="bento-label">DOMAIN</span>
+          <h4>Full-Stack &amp; AI</h4>
+          <p class="muted">APIs, Web Apps &amp; ML</p>
+        </article>
+        <article class="bento-card spotlight-card reveal">
+          <span class="bento-label">TIMEZONE</span>
+          <h4>IST (UTC +5:30)</h4>
+          <p class="muted">Delhi / NCR, India</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section container">
+      <div class="section-header reveal">
+        <span class="section-tag">02 // REPOSITORIES</span>
+        <div class="section-row">
+          <h2>Featured &amp; Live GitHub Sync</h2>
+          <span id="gh-status" class="gh-status">Syncing @gyaneshwar-dixit-2006…</span>
+        </div>
+      </div>
+      <div id="projects-grid" class="projects-grid"></div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section container">
+      <div class="section-header reveal">
+        <span class="section-tag">03 // TECH_MATRIX</span>
+        <h2>Core Stack &amp; Tooling.</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-group spotlight-card reveal">
+          <h3>Languages</h3>
+          <div class="pill-list">
+            <span class="pill">Python</span>
+            <span class="pill">JavaScript</span>
+            <span class="pill">TypeScript</span>
+            <span class="pill">C / C++</span>
+            <span class="pill">SQL</span>
+          </div>
+        </div>
+        <div class="skill-group spotlight-card reveal">
+          <h3>Frontend</h3>
+          <div class="pill-list">
+            <span class="pill">HTML5 &amp; CSS3</span>
+            <span class="pill">React</span>
+            <span class="pill">Next.js</span>
+            <span class="pill">Tailwind CSS</span>
+          </div>
+        </div>
+        <div class="skill-group spotlight-card reveal">
+          <h3>Backend &amp; AI</h3>
+          <div class="pill-list">
+            <span class="pill">Node.js</span>
+            <span class="pill">Express</span>
+            <span class="pill">FastAPI</span>
+            <span class="pill">REST APIs</span>
+            <span class="pill">Machine Learning</span>
+          </div>
+        </div>
+        <div class="skill-group spotlight-card reveal">
+          <h3>Infra &amp; Tools</h3>
+          <div class="pill-list">
+            <span class="pill">Git &amp; GitHub</span>
+            <span class="pill">Docker</span>
+            <span class="pill">Linux</span>
+            <span class="pill">VS Code</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section container">
+      <div class="contact-card spotlight-card reveal">
+        <span class="section-tag">04 // ESTABLISH_CONNECTION</span>
+        <h2>Let's build something impactful.</h2>
+        <p>
+          Open for internships, hackathon teams, and interesting engineering collaborations.
+        </p>
+        <div class="contact-actions">
+          <a href="https://www.linkedin.com/in/gyaneshwar-dixit-46a973244/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            Connect on LinkedIn ↗
+          </a>
+          <a href="https://github.com/gyaneshwar-dixit-2006" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+            Follow on GitHub ↗
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <p class="mono">© <span id="year"></span> Gyaneshwar Dixit // Built with precision.</p>
+    <p class="muted mono">Press <kbd>Ctrl</kbd>+<kbd>K</kbd> for quick jump</p>
+  </footer>
+
+  <!-- Command Palette Modal -->
+  <div id="cmd-modal" class="cmd-modal" hidden>
+    <div class="cmd-backdrop"></div>
+    <div class="cmd-box" role="dialog" aria-modal="true" aria-label="Quick Navigation">
+      <input id="cmd-input" type="text" class="mono" placeholder="> jump to section or open link..." autocomplete="off" />
+      <ul id="cmd-list" class="cmd-list mono">
+        <li data-action="scroll" data-target="#about">01.sys — About</li>
+        <li data-action="scroll" data-target="#projects">02.repos — Projects</li>
+        <li data-action="scroll" data-target="#skills">03.stack — Skills</li>
+        <li data-action="scroll" data-target="#contact">04.ping — Contact</li>
+        <li data-action="link" data-target="https://github.com/gyaneshwar-dixit-2006">Open GitHub Profile ↗</li>
+        <li data-action="link" data-target="https://www.linkedin.com/in/gyaneshwar-dixit-46a973244/">Open LinkedIn Profile ↗</li>
+      </ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
